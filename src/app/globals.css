@@ -3,6 +3,9 @@
 }
 
 body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.5;
@@ -10,8 +13,45 @@ body {
   background-color: #f8fafc;
 }
 
+a {
+  color: #2563eb;
+}
+
 main {
+  flex: 1;
+  width: 100%;
   max-width: 1100px;
   margin: 0 auto;
   padding: 24px 16px;
+}
+
+/* Layout: header and footer */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px;
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.site-footer {
+  padding: 16px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 14px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
 }
