@@ -2,16 +2,22 @@ import type { SortOption } from "@/types/city";
 import styles from "./CityFilters.module.css";
 
 type CityFiltersProps = {
+  continents: string[];
   searchQuery: string;
+  selectedContinent: string;
   sortOption: SortOption;
   onSearchQueryChange: (searchQuery: string) => void;
+  onContinentChange: (continent: string) => void;
   onSortOptionChange: (sortOption: SortOption) => void;
 };
 
 export default function CityFilters({
+  continents,
   searchQuery,
+  selectedContinent,
   sortOption,
   onSearchQueryChange,
+  onContinentChange,
   onSortOptionChange,
 }: CityFiltersProps) {
   return (
@@ -29,6 +35,22 @@ export default function CityFilters({
           value={searchQuery}
           onChange={(event) => onSearchQueryChange(event.target.value)}
         />
+      </div>
+
+      <div className={styles.field}>
+        <label htmlFor="city-continent">Kontynent</label>
+        <select
+          id="city-continent"
+          value={selectedContinent}
+          onChange={(event) => onContinentChange(event.target.value)}
+        >
+          <option value="all">Wszystkie</option>
+          {continents.map((continent) => (
+            <option key={continent} value={continent}>
+              {continent}
+            </option>
+          ))}
+        </select>
       </div>
 
       <div className={styles.field}>
