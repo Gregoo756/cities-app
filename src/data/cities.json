@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Barcelona",
+    "slug": "barcelona",
+    "country": "Hiszpania",
+    "continent": "Europa",
+    "dailyCost": 450,
+    "description": "Stolica Katalonii słynąca z architektury Antoniego Gaudíego. Warto zobaczyć Sagrada Família, Park Güell, przespacerować się La Ramblą i odpocząć na miejskich plażach."
+  },
+  {
+    "id": 2,
+    "name": "Paris",
+    "slug": "paris",
+    "country": "Francja",
+    "continent": "Europa",
+    "dailyCost": 600,
+    "description": "Miasto sztuki i romantyzmu. Największe atrakcje to wieża Eiffla, Luwr, katedra Notre-Dame i wzgórze Montmartre z widokiem na całe miasto."
+  },
+  {
+    "id": 3,
+    "name": "Rome",
+    "slug": "rome",
+    "country": "Włochy",
+    "continent": "Europa",
+    "dailyCost": 500,
+    "description": "Wieczne Miasto pełne zabytków starożytności. Koloseum, Forum Romanum, Fontanna di Trevi i Watykan z Bazyliką św. Piotra to punkty obowiązkowe."
+  },
+  {
+    "id": 4,
+    "name": "Prague",
+    "slug": "prague",
+    "country": "Czechy",
+    "continent": "Europa",
+    "dailyCost": 350,
+    "description": "Malownicza stolica Czech z dobrze zachowaną starówką. Warto przejść Mostem Karola, zwiedzić Hradczany i zobaczyć zegar astronomiczny na Rynku Staromiejskim."
+  },
+  {
+    "id": 5,
+    "name": "Lisbon",
+    "slug": "lisbon",
+    "country": "Portugalia",
+    "continent": "Europa",
+    "dailyCost": 400,
+    "description": "Słoneczne miasto położone na wzgórzach nad Tagiem. Słynie z zabytkowych tramwajów, dzielnicy Alfama, Wieży Belém i tradycyjnych pastéis de nata."
+  },
+  {
+    "id": 6,
+    "name": "Amsterdam",
+    "slug": "amsterdam",
+    "country": "Holandia",
+    "continent": "Europa",
+    "dailyCost": 650,
+    "description": "Miasto kanałów, rowerów i wąskich kamienic. Warto odwiedzić Rijksmuseum, Muzeum Van Gogha, Dom Anny Frank i popłynąć łodzią po kanałach."
+  },
+  {
+    "id": 7,
+    "name": "Kraków",
+    "slug": "krakow",
+    "country": "Polska",
+    "continent": "Europa",
+    "dailyCost": 250,
+    "description": "Dawna stolica Polski z jednym z największych średniowiecznych rynków w Europie. Atrakcje to Wawel, Sukiennice, Kościół Mariacki i klimatyczny Kazimierz."
+  },
+  {
+    "id": 8,
+    "name": "Tokyo",
+    "slug": "tokyo",
+    "country": "Japonia",
+    "continent": "Azja",
+    "dailyCost": 550,
+    "description": "Ogromna metropolia łącząca nowoczesność z tradycją. Warto zobaczyć skrzyżowanie Shibuya, świątynię Sensō-ji, wieżę Tokyo Skytree i dzielnicę Akihabara."
+  },
+  {
+    "id": 9,
+    "name": "Kyoto",
+    "slug": "kyoto",
+    "country": "Japonia",
+    "continent": "Azja",
+    "dailyCost": 450,
+    "description": "Dawna stolica Japonii z setkami świątyń i ogrodów. Najbardziej znane są Fushimi Inari z tysiącami bram torii, Złoty Pawilon i bambusowy las Arashiyama."
+  },
+  {
+    "id": 10,
+    "name": "Bangkok",
+    "slug": "bangkok",
+    "country": "Tajlandia",
+    "continent": "Azja",
+    "dailyCost": 250,
+    "description": "Tętniąca życiem stolica Tajlandii. Turyści odwiedzają Wielki Pałac Królewski, świątynię Wat Arun, pływające targi i uliczne stoiska z jedzeniem."
+  },
+  {
+    "id": 11,
+    "name": "Singapore",
+    "slug": "singapore",
+    "country": "Singapur",
+    "continent": "Azja",
+    "dailyCost": 600,
+    "description": "Nowoczesne miasto-państwo w Azji Południowo-Wschodniej. Do atrakcji należą Marina Bay Sands, ogrody Gardens by the Bay i rozrywkowa wyspa Sentosa."
+  },
+  {
+    "id": 12,
+    "name": "Seoul",
+    "slug": "seoul",
+    "country": "Korea Południowa",
+    "continent": "Azja",
+    "dailyCost": 450,
+    "description": "Stolica Korei Południowej pełna kontrastów. Warto zwiedzić pałac Gyeongbokgung, wioskę Bukchon Hanok, wieżę N Seoul Tower i targ Myeongdong."
+  },
+  {
+    "id": 13,
+    "name": "New York",
+    "slug": "new-york",
+    "country": "Stany Zjednoczone",
+    "continent": "Ameryka Północna",
+    "dailyCost": 900,
+    "description": "Miasto, które nigdy nie śpi. Najważniejsze atrakcje to Statua Wolności, Times Square, Central Park, Empire State Building i Most Brookliński."
+  },
+  {
+    "id": 14,
+    "name": "Los Angeles",
+    "slug": "los-angeles",
+    "country": "Stany Zjednoczone",
+    "continent": "Ameryka Północna",
+    "dailyCost": 800,
+    "description": "Kalifornijska stolica rozrywki. Warto zobaczyć napis Hollywood, Aleję Gwiazd, plażę Santa Monica i Obserwatorium Griffitha."
+  },
+  {
+    "id": 15,
+    "name": "Mexico City",
+    "slug": "mexico-city",
+    "country": "Meksyk",
+    "continent": "Ameryka Północna",
+    "dailyCost": 300,
+    "description": "Ogromna stolica Meksyku z bogatą historią. Atrakcje to plac Zócalo, Narodowe Muzeum Antropologii, Dom Fridy Kahlo i pobliskie piramidy Teotihuacán."
+  },
+  {
+    "id": 16,
+    "name": "Rio de Janeiro",
+    "slug": "rio-de-janeiro",
+    "country": "Brazylia",
+    "continent": "Ameryka Południowa",
+    "dailyCost": 350,
+    "description": "Brazylijskie miasto słynące z karnawału i plaż. Warto zobaczyć pomnik Chrystusa Odkupiciela, Głowę Cukru oraz plaże Copacabana i Ipanema."
+  },
+  {
+    "id": 17,
+    "name": "Buenos Aires",
+    "slug": "buenos-aires",
+    "country": "Argentyna",
+    "continent": "Ameryka Południowa",
+    "dailyCost": 300,
+    "description": "Stolica Argentyny nazywana Paryżem Ameryki Południowej. Słynie z tanga, kolorowej dzielnicy La Boca, cmentarza Recoleta i argentyńskich steków."
+  },
+  {
+    "id": 18,
+    "name": "Cape Town",
+    "slug": "cape-town",
+    "country": "Republika Południowej Afryki",
+    "continent": "Afryka",
+    "dailyCost": 350,
+    "description": "Malownicze miasto u stóp Góry Stołowej. Atrakcje to wjazd kolejką na Górę Stołową, Przylądek Dobrej Nadziei i kolonia pingwinów na plaży Boulders."
+  },
+  {
+    "id": 19,
+    "name": "Marrakesh",
+    "slug": "marrakesh",
+    "country": "Maroko",
+    "continent": "Afryka",
+    "dailyCost": 250,
+    "description": "Barwne miasto pełne orientalnych zapachów i kolorów. Warto odwiedzić plac Dżami al-Fana, tradycyjne suki, Ogród Majorelle i Pałac Bahia."
+  },
+  {
+    "id": 20,
+    "name": "Sydney",
+    "slug": "sydney",
+    "country": "Australia",
+    "continent": "Australia i Oceania",
+    "dailyCost": 700,
+    "description": "Największe miasto Australii położone nad malowniczą zatoką. Najważniejsze atrakcje to gmach Opery, most Harbour Bridge i słynna plaża Bondi."
+  }
+]
