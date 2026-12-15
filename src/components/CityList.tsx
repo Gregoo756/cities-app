@@ -7,6 +7,14 @@ type CityListProps = {
 };
 
 export default function CityList({ cities }: CityListProps) {
+  if (cities.length === 0) {
+    return (
+      <p className={styles.emptyMessage}>
+        Nie znaleziono miast spełniających kryteria wyszukiwania.
+      </p>
+    );
+  }
+
   return (
     <ul className={styles.list}>
       {cities.map((city) => (
