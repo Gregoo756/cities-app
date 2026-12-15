@@ -12,25 +12,13 @@
   font-size: 20px;
 }
 
-.details {
-  margin: 0;
+.titleLink {
+  color: #1e293b;
+  text-decoration: none;
 }
 
-.detailRow {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 4px 0;
-  border-bottom: 1px solid #f1f5f9;
-  font-size: 14px;
-}
-
-.detailRow dt {
-  color: #64748b;
-}
-
-.detailRow dd {
-  margin: 0;
-  font-weight: 600;
-  text-align: right;
+.titleLink:hover,
+.titleLink:focus-visible {
+  color: #2563eb;
+  text-decoration: underline;
 }

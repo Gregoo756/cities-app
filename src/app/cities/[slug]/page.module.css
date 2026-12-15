@@ -1,0 +1,16 @@
+.details {
+  max-width: 700px;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.details h1 {
+  margin-top: 0;
+}
+
+.details h2 {
+  margin-top: 24px;
+  font-size: 20px;
+}

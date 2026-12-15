@@ -1,5 +1,6 @@
+import Link from "next/link";
 import type { City } from "@/types/city";
-import { formatPrice } from "@/lib/formatPrice";
+import CityFacts from "./CityFacts";
 import styles from "./CityCard.module.css";
 
 type CityCardProps = {
@@ -9,22 +10,13 @@ type CityCardProps = {
 export default function CityCard({ city }: CityCardProps) {
   return (
     <article className={styles.card}>
-      <h3 className={styles.title}>{city.name}</h3>
+      <h3 className={styles.title}>
+        <Link href={`/cities/${city.slug}`} className={styles.titleLink}>
+          {city.name}
+        </Link>
+      </h3>
 
-      <dl className={styles.details}>
-        <div className={styles.detailRow}>
-          <dt>Państwo</dt>
-          <dd>{city.country}</dd>
-        </div>
-        <div className={styles.detailRow}>
-          <dt>Kontynent</dt>
-          <dd>{city.continent}</dd>
-        </div>
-        <div className={styles.detailRow}>
-          <dt>Dzienny koszt pobytu</dt>
-          <dd>{formatPrice(city.dailyCost)}</dd>
-        </div>
-      </dl>
+      <CityFacts city={city} />
     </article>
   );
 }
