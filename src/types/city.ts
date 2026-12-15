@@ -8,3 +8,5 @@ export type City = {
   dailyCost: number;
   description: string;
 };
+
+export type SortOption = "default" | "name-asc" | "cost-asc" | "cost-desc";

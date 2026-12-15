@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import type { City } from "@/types/city";
-import { filterCitiesByName } from "@/lib/cityFilters";
+import type { City, SortOption } from "@/types/city";
+import { filterCitiesByName, sortCities } from "@/lib/cityFilters";
 import CityFilters from "./CityFilters";
 import CityList from "./CityList";
 
@@ -12,14 +12,18 @@ type CityExplorerProps = {
 
 export default function CityExplorer({ cities }: CityExplorerProps) {
   const [searchQuery, setSearchQuery] = useState("");
+  const [sortOption, setSortOption] = useState<SortOption>("default");
 
-  const visibleCities = filterCitiesByName(cities, searchQuery);
+  const filteredCities = filterCitiesByName(cities, searchQuery);
+  const visibleCities = sortCities(filteredCities, sortOption);
 
   return (
     <>
       <CityFilters
         searchQuery={searchQuery}
+        sortOption={sortOption}
         onSearchQueryChange={setSearchQuery}
+        onSortOptionChange={setSortOption}
       />
 
       <section aria-labelledby="city-list-heading">
