@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import type { City, SortOption } from "@/types/city";
 import { getVisibleCities } from "@/lib/cityFilters";
@@ -22,6 +23,8 @@ export default function CityExplorer({ cities, continents }: CityExplorerProps) 
     selectedContinent,
     sortOption,
   });
+
+  const isAtlantisSearch = searchQuery.trim().toLowerCase() === "atlantis";
 
   function toggleFavoriteCity(cityId: number) {
     setFavoriteCityIds((currentIds) =>
@@ -48,11 +51,18 @@ export default function CityExplorer({ cities, continents }: CityExplorerProps) 
         <p>
           Ulubione miasta: <strong>{favoriteCityIds.length}</strong>
         </p>
-        <CityList
-          cities={visibleCities}
-          favoriteCityIds={favoriteCityIds}
-          onToggleFavorite={toggleFavoriteCity}
-        />
+        {isAtlantisSearch ? (
+          <p>
+            Atlantyda zatonęła dawno temu…{" "}
+            <Link href="/cities/atlantis">Zobacz, co po niej zostało</Link>
+          </p>
+        ) : (
+          <CityList
+            cities={visibleCities}
+            favoriteCityIds={favoriteCityIds}
+            onToggleFavorite={toggleFavoriteCity}
+          />
+        )}
       </section>
     </>
   );
