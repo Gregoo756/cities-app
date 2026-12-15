@@ -15,12 +15,21 @@ export default function CityExplorer({ cities, continents }: CityExplorerProps) 
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedContinent, setSelectedContinent] = useState("all");
   const [sortOption, setSortOption] = useState<SortOption>("default");
+  const [favoriteCityIds, setFavoriteCityIds] = useState<number[]>([]);
 
   const visibleCities = getVisibleCities(cities, {
     searchQuery,
     selectedContinent,
     sortOption,
   });
+
+  function toggleFavoriteCity(cityId: number) {
+    setFavoriteCityIds((currentIds) =>
+      currentIds.includes(cityId)
+        ? currentIds.filter((id) => id !== cityId)
+        : [...currentIds, cityId],
+    );
+  }
 
   return (
     <>
@@ -36,7 +45,14 @@ export default function CityExplorer({ cities, continents }: CityExplorerProps) 
 
       <section aria-labelledby="city-list-heading">
         <h2 id="city-list-heading">Lista miast ({visibleCities.length})</h2>
-        <CityList cities={visibleCities} />
+        <p>
+          Ulubione miasta: <strong>{favoriteCityIds.length}</strong>
+        </p>
+        <CityList
+          cities={visibleCities}
+          favoriteCityIds={favoriteCityIds}
+          onToggleFavorite={toggleFavoriteCity}
+        />
       </section>
     </>
   );

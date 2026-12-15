@@ -5,9 +5,19 @@ import styles from "./CityCard.module.css";
 
 type CityCardProps = {
   city: City;
+  isFavorite: boolean;
+  onToggleFavorite: (cityId: number) => void;
 };
 
-export default function CityCard({ city }: CityCardProps) {
+export default function CityCard({
+  city,
+  isFavorite,
+  onToggleFavorite,
+}: CityCardProps) {
+  const favoriteButtonClassName = isFavorite
+    ? `${styles.favoriteButton} ${styles.favoriteButtonActive}`
+    : styles.favoriteButton;
+
   return (
     <article className={styles.card}>
       <h3 className={styles.title}>
@@ -17,6 +27,14 @@ export default function CityCard({ city }: CityCardProps) {
       </h3>
 
       <CityFacts city={city} />
+
+      <button
+        type="button"
+        className={favoriteButtonClassName}
+        onClick={() => onToggleFavorite(city.id)}
+      >
+        {isFavorite ? "Usuń z ulubionych" : "Dodaj do ulubionych"}
+      </button>
     </article>
   );
 }
